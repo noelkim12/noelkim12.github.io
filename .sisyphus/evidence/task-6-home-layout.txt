@@ -1,0 +1,25 @@
+=== file exists ===
+_layouts/home.html
+=== layout default ===
+layout: default
+=== hero-title ===
+  <h1 class="hero-title">Tech Notes<br>&amp; Insights</h1>
+=== site.posts loop ===
+    <span class="section-count">{{ site.posts.size }} article{% if site.posts.size != 1 %}s{% endif %}</span>
+    {% for post in site.posts %}
+=== post.url ===
+      <a href="{{ post.url | relative_url }}" class="article-link">
+=== article-date ===
+          <span class="article-date">{{ post.date | date: "%Y.%m.%d" }}</span>
+=== article-badge ===
+          <span class="article-badge">{{ post.badge }}</span>
+=== site.posts.size ===
+    <span class="section-count">{{ site.posts.size }} article{% if site.posts.size != 1 %}s{% endif %}</span>
+ruby 3.1.1p18 (2022-02-18 revision 53f5fc4236) [x86_64-linux-musl]
+Configuration file: /srv/jekyll/_config.yml
+            Source: /srv/jekyll
+       Destination: /srv/jekyll/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... 
+                    done in 0.021 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.

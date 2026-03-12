@@ -1,0 +1,35 @@
+---
+layout: default
+---
+
+<!-- Hero Section -->
+<header class="hero">
+  <div class="hero-eyebrow">{{ site.url | remove: 'https://' }}</div>
+  <h1 class="hero-title">Tech Notes<br>&amp; Insights</h1>
+  <p class="hero-subtitle">{{ site.description }}</p>
+  <div class="hero-rule"></div>
+</header>
+
+<!-- Article List -->
+<section>
+  <div class="section-header">
+    <span class="section-label">Recent Posts</span>
+    <span class="section-count">{{ site.posts.size }} article{% if site.posts.size != 1 %}s{% endif %}</span>
+  </div>
+  <ul class="article-list">
+    {% for post in site.posts %}
+    <li class="article-item">
+      <a href="{{ post.url | relative_url }}" class="article-link">
+        <div class="article-meta">
+          <span class="article-date">{{ post.date | date: "%Y.%m.%d" }}</span>
+          {% if post.badge %}
+          <span class="article-badge">{{ post.badge }}</span>
+          {% endif %}
+        </div>
+        <h2 class="article-title">{{ post.title }}</h2>
+        <p class="article-excerpt">{{ post.excerpt | strip_html | truncate: 200 }}</p>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
