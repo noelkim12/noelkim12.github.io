@@ -1,0 +1,11 @@
+.spec-grid {
+  .spec-grid { grid-template-columns: 1fr; }
+.callout {
+.callout p {
+.pipeline-compare {
+  .pipeline-compare { grid-template-columns: 1fr; }
+.tag.warn { background: #fef3c7; color: #92400e; }
+.hero-title {
+  .hero-title { font-size: 34px; }
+.article-link {
+.article-link:hover {

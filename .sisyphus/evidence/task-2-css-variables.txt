@@ -1,0 +1,5 @@
+  --ink: #1a1a2e;
+  --paper: #f8f6f1;
+  --accent: #2563eb;
+  --highlight: #fef3c7;
+  --code-bg: #1e293b;
