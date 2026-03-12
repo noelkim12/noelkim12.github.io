@@ -282,9 +282,4 @@
   margin: 48px 0;
 }
 
-@media (max-width: 640px) {
-  .page { padding: 32px 20px 48px; }
-  .report-title { font-size: 28px; }
-  .pipeline-compare { grid-template-columns: 1fr; }
-  .spec-grid { grid-template-columns: 1fr; }
-}
+

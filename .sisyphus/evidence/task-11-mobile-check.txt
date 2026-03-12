@@ -1,0 +1,20 @@
+=== sidebar.js exists ===
+-rw-r--r-- 1 noel noel 788 Mar 13 04:41 assets/js/sidebar.js
+
+=== sidebar-toggle in default.html ===
+  <button class="sidebar-toggle" id="sidebar-toggle" aria-label="메뉴 열기">☰</button>
+
+=== sidebar-overlay in default.html ===
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+=== mobile CSS 768px ===
+@media (max-width: 768px) {
+
+=== sidebar.is-open CSS ===
+  .sidebar.is-open {
+
+=== old 640px removed from main.css ===
+Old 640px breakpoint removed (GOOD)
+
+=== old 640px removed from components.css ===
+Old 640px breakpoint removed from components.css (GOOD)
