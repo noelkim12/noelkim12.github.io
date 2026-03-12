@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'ko' }}">
+<head>
+  {% include head.html %}
+</head>
+<body>
+  <div class="site-wrapper">
+    {% include sidebar.html %}
+    <main class="site-content">
+      {{ content }}
+    </main>
+  </div>
+  {% include footer.html %}
+  <script src="{{ '/assets/js/sidebar.js' | relative_url }}"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+=== layout exists ===
+_layouts/default.html
+=== includes head ===
+  {% include head.html %}
+=== includes sidebar ===
+    {% include sidebar.html %}
+=== includes footer ===
+  {% include footer.html %}
+=== content block ===
+      {{ content }}
+=== site-wrapper ===
+  <div class="site-wrapper">
