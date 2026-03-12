@@ -1,0 +1,168 @@
+Fetching gem metadata from https://rubygems.org/...........
+Resolving dependencies...
+Fetching csv 3.3.5
+Fetching forwardable-extended 2.6.0
+Fetching logger 1.7.0
+Fetching liquid 4.0.4
+Fetching mercenary 0.3.6
+Fetching safe_yaml 1.0.5
+Fetching public_suffix 7.0.5
+Fetching concurrent-ruby 1.3.6
+Fetching eventmachine 1.2.7
+Fetching colorator 1.1.0
+Fetching http_parser.rb 0.8.1
+Fetching ffi 1.17.3 (x86_64-linux-gnu)
+Fetching rb-fsevent 0.11.2
+Fetching rexml 3.4.4
+Fetching rouge 3.30.0
+Fetching webrick 1.9.2
+Installing forwardable-extended 2.6.0
+Installing mercenary 0.3.6
+Installing safe_yaml 1.0.5
+Installing csv 3.3.5
+Installing rb-fsevent 0.11.2
+Installing colorator 1.1.0
+Fetching pathutil 0.16.2
+Installing rexml 3.4.4
+Installing logger 1.7.0
+Installing public_suffix 7.0.5
+Installing pathutil 0.16.2
+Installing liquid 4.0.4
+Installing webrick 1.9.2
+Installing http_parser.rb 0.8.1 with native extensions
+Installing eventmachine 1.2.7 with native extensions
+Installing concurrent-ruby 1.3.6
+Fetching addressable 2.8.9
+Installing addressable 2.8.9
+Installing rouge 3.30.0
+Installing ffi 1.17.3 (x86_64-linux-gnu)
+Fetching kramdown 2.5.2
+Installing kramdown 2.5.2
+Fetching i18n 1.14.8
+Installing i18n 1.14.8
+Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
+
+current directory:
+/tmp/blog-redesign/vendor/bundle/ruby/3.2.0/gems/eventmachine-1.2.7/ext
+/usr/bin/ruby3.2 -I/usr/lib/ruby/vendor_ruby extconf.rb
+mkmf.rb can't find header files for ruby at /usr/lib/ruby/include/ruby.h
+
+You might have to install separate package for the ruby development
+environment, ruby-dev or ruby-devel for example.
+
+extconf failed, exit code 1
+
+Gem files will remain installed in
+/tmp/blog-redesign/vendor/bundle/ruby/3.2.0/gems/eventmachine-1.2.7 for
+inspection.
+Results logged to
+/tmp/blog-redesign/vendor/bundle/ruby/3.2.0/extensions/x86_64-linux-gnu/3.2.0/eventmachine-1.2.7/gem_make.out
+
+  /usr/lib/ruby/vendor_ruby/rubygems/ext/builder.rb:119:in `run'
+  /usr/lib/ruby/vendor_ruby/rubygems/ext/ext_conf_builder.rb:28:in `build'
+  /usr/lib/ruby/vendor_ruby/rubygems/ext/builder.rb:187:in `build_extension'
+/usr/lib/ruby/vendor_ruby/rubygems/ext/builder.rb:221:in `block in
+build_extensions'
+  /usr/lib/ruby/vendor_ruby/rubygems/ext/builder.rb:218:in `each'
+  /usr/lib/ruby/vendor_ruby/rubygems/ext/builder.rb:218:in `build_extensions'
+  /usr/lib/ruby/vendor_ruby/rubygems/installer.rb:844:in `build_extensions'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/rubygems_gem_installer.rb:112:in
+`build_extensions'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/rubygems_gem_installer.rb:30:in
+`install'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/source/rubygems.rb:217:in
+`block in install'
+  /usr/lib/ruby/vendor_ruby/rubygems.rb:962:in `time'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/source/rubygems.rb:216:in
+`install'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/installer/gem_installer.rb:54:in
+`install'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/installer/gem_installer.rb:17:in
+`install_from_spec'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/installer/parallel_installer.rb:133:in
+`do_install'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/installer/parallel_installer.rb:124:in
+`block in worker_pool'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/worker.rb:62:in
+`apply_func'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/worker.rb:57:in
+`block in process_queue'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/worker.rb:54:in
+`loop'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/worker.rb:54:in
+`process_queue'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/worker.rb:90:in
+`block (2 levels) in create_threads'
+
+An error occurred while installing eventmachine (1.2.7), and Bundler cannot
+continue.
+
+In Gemfile:
+  jekyll-seo-tag was resolved to 2.8.0, which depends on
+    jekyll was resolved to 3.10.0, which depends on
+      em-websocket was resolved to 0.5.3, which depends on
+        eventmachine
+
+
+Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
+
+current directory:
+/tmp/blog-redesign/vendor/bundle/ruby/3.2.0/gems/http_parser.rb-0.8.1/ext/ruby_http_parser
+/usr/bin/ruby3.2 -I/usr/lib/ruby/vendor_ruby extconf.rb
+mkmf.rb can't find header files for ruby at /usr/lib/ruby/include/ruby.h
+
+You might have to install separate package for the ruby development
+environment, ruby-dev or ruby-devel for example.
+
+extconf failed, exit code 1
+
+Gem files will remain installed in
+/tmp/blog-redesign/vendor/bundle/ruby/3.2.0/gems/http_parser.rb-0.8.1 for
+inspection.
+Results logged to
+/tmp/blog-redesign/vendor/bundle/ruby/3.2.0/extensions/x86_64-linux-gnu/3.2.0/http_parser.rb-0.8.1/gem_make.out
+
+  /usr/lib/ruby/vendor_ruby/rubygems/ext/builder.rb:119:in `run'
+  /usr/lib/ruby/vendor_ruby/rubygems/ext/ext_conf_builder.rb:28:in `build'
+  /usr/lib/ruby/vendor_ruby/rubygems/ext/builder.rb:187:in `build_extension'
+/usr/lib/ruby/vendor_ruby/rubygems/ext/builder.rb:221:in `block in
+build_extensions'
+  /usr/lib/ruby/vendor_ruby/rubygems/ext/builder.rb:218:in `each'
+  /usr/lib/ruby/vendor_ruby/rubygems/ext/builder.rb:218:in `build_extensions'
+  /usr/lib/ruby/vendor_ruby/rubygems/installer.rb:844:in `build_extensions'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/rubygems_gem_installer.rb:112:in
+`build_extensions'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/rubygems_gem_installer.rb:30:in
+`install'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/source/rubygems.rb:217:in
+`block in install'
+  /usr/lib/ruby/vendor_ruby/rubygems.rb:962:in `time'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/source/rubygems.rb:216:in
+`install'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/installer/gem_installer.rb:54:in
+`install'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/installer/gem_installer.rb:17:in
+`install_from_spec'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/installer/parallel_installer.rb:133:in
+`do_install'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/installer/parallel_installer.rb:124:in
+`block in worker_pool'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/worker.rb:62:in
+`apply_func'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/worker.rb:57:in
+`block in process_queue'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/worker.rb:54:in
+`loop'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/worker.rb:54:in
+`process_queue'
+/home/noel/.local/share/gem/ruby/3.2.0/gems/bundler-4.0.8/lib/bundler/worker.rb:90:in
+`block (2 levels) in create_threads'
+
+An error occurred while installing http_parser.rb (0.8.1), and Bundler cannot
+continue.
+
+In Gemfile:
+  jekyll-seo-tag was resolved to 2.8.0, which depends on
+    jekyll was resolved to 3.10.0, which depends on
+      em-websocket was resolved to 0.5.3, which depends on
+        http_parser.rb

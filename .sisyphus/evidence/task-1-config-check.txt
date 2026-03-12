@@ -1,0 +1,5 @@
+url: "https://blog.noelkim12.dev"
+baseurl: ""
+permalink: /:categories/:title/
+  - jekyll-seo-tag
+  - .sisyphus/

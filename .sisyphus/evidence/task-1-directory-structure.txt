@@ -1,0 +1,24 @@
+/tmp/blog-redesign/_includes/:
+total 8
+drwxr-xr-x  2 noel noel 4096 Mar 13 04:02 .
+drwxr-xr-x 12 noel noel 4096 Mar 13 04:13 ..
+
+/tmp/blog-redesign/_layouts/:
+total 8
+drwxr-xr-x  2 noel noel 4096 Mar 13 04:02 .
+drwxr-xr-x 12 noel noel 4096 Mar 13 04:13 ..
+
+/tmp/blog-redesign/_posts/:
+total 8
+drwxr-xr-x  2 noel noel 4096 Mar 13 04:02 .
+drwxr-xr-x 12 noel noel 4096 Mar 13 04:13 ..
+
+/tmp/blog-redesign/assets/css/:
+total 8
+drwxr-xr-x 2 noel noel 4096 Mar 13 04:02 .
+drwxr-xr-x 5 noel noel 4096 Mar 13 04:02 ..
+
+/tmp/blog-redesign/assets/js/:
+total 8
+drwxr-xr-x 2 noel noel 4096 Mar 13 04:02 .
+drwxr-xr-x 5 noel noel 4096 Mar 13 04:02 ..
