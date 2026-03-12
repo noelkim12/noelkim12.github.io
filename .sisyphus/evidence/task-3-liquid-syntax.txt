@@ -1,0 +1,7 @@
+=== Dynamic title ===
+<title>{% if page.title %}{{ page.title }} — {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+=== relative_url ===
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/components.css' | relative_url }}">
+=== Dynamic year ===
+  <span>&copy; {{ site.time | date: "%Y" }} Noel Kim</span>

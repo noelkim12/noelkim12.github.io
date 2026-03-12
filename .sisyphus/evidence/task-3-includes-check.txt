@@ -1,0 +1,18 @@
+=== head.html exists ===
+_includes/head.html
+=== footer.html exists ===
+_includes/footer.html
+=== Google Fonts link ===
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+=== main.css link ===
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+=== components.css link ===
+<link rel="stylesheet" href="{{ '/assets/css/components.css' | relative_url }}">
+=== SEO tag ===
+{% seo %}
+=== Noel Kim ===
+  <span>&copy; {{ site.time | date: "%Y" }} Noel Kim</span>
+=== GitHub link ===
+    <a href="https://github.com/noelkim12" target="_blank" rel="noopener">GitHub</a>
+=== Dynamic year ===
+  <span>&copy; {{ site.time | date: "%Y" }} Noel Kim</span>
