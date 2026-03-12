@@ -1,0 +1,20 @@
+=== build output ===
+ruby 3.1.1p18 (2022-02-18 revision 53f5fc4236) [x86_64-linux-musl]
+Configuration file: /srv/jekyll/_config.yml
+            Source: /srv/jekyll
+       Destination: /srv/jekyll/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... 
+                    done in 0.031 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.
+
+=== site-wrapper ===
+1
+=== sidebar ===
+14
+=== hero-title ===
+1
+=== article-list ===
+1
+=== site-footer ===
+1

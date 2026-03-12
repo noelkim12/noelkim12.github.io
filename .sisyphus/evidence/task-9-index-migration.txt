@@ -1,0 +1,10 @@
+=== index.html content ===
+---
+layout: home
+title: "Noel's Tech Notes"
+---
+
+=== no inline style ===
+No inline styles found (GOOD)
+=== no head tag ===
+No head tag found (GOOD)
