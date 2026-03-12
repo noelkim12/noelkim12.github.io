@@ -1,0 +1,27 @@
+title: "Noel's Tech Notes"
+description: "AI, Voice Agent, MLOps 등 관심 분야의 기술 동향 분석과 인사이트"
+url: "https://blog.noelkim12.dev"
+baseurl: ""
+lang: ko
+permalink: /:categories/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - .sisyphus/
+  - Gemfile.lock
+  - README.md
+  - node_modules/
