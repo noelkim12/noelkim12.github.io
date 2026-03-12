@@ -1,0 +1,14 @@
+=== sidebar.html exists ===
+_includes/sidebar.html
+=== sidebar wrapper ===
+<aside class="sidebar" id="sidebar">
+=== sidebar-header ===
+  <div class="sidebar-header">
+=== site.categories loop ===
+      {% for category in site.categories %}
+=== site.tags loop ===
+      {% for tag in site.tags %}
+=== github link ===
+      <li><a href="https://github.com/noelkim12" target="_blank" rel="noopener">GitHub</a></li>
+=== close button ===
+  <button class="sidebar-close" id="sidebar-close" aria-label="메뉴 닫기">&times;</button>

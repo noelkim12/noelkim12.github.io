@@ -1,1 +1,42 @@
-<aside class="sidebar" id="sidebar"></aside>
+<aside class="sidebar" id="sidebar">
+  <button class="sidebar-close" id="sidebar-close" aria-label="메뉴 닫기">&times;</button>
+  
+  <!-- Site Title / Home Link -->
+  <div class="sidebar-header">
+    <a href="{{ '/' | relative_url }}" class="sidebar-logo">{{ site.title }}</a>
+  </div>
+  
+  <!-- Categories (auto-generated) -->
+  <nav class="sidebar-section">
+    <h3 class="sidebar-heading">Categories</h3>
+    <ul class="sidebar-list">
+      {% for category in site.categories %}
+      <li>
+        <a href="{{ '/categories/' | relative_url }}#{{ category[0] | slugify }}">
+          {{ category[0] }} <span class="sidebar-count">{{ category[1].size }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </nav>
+  
+  <!-- Tags -->
+  <nav class="sidebar-section">
+    <h3 class="sidebar-heading">Tags</h3>
+    <div class="sidebar-tags">
+      {% for tag in site.tags %}
+      <a href="{{ '/tags/' | relative_url }}#{{ tag[0] | slugify }}" class="sidebar-tag">
+        {{ tag[0] }}
+      </a>
+      {% endfor %}
+    </div>
+  </nav>
+  
+  <!-- External Links -->
+  <nav class="sidebar-section">
+    <h3 class="sidebar-heading">Links</h3>
+    <ul class="sidebar-list">
+      <li><a href="https://github.com/noelkim12" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </nav>
+</aside>

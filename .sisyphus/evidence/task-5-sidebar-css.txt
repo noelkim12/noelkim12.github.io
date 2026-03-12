@@ -1,0 +1,23 @@
+=== .sidebar CSS ===
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  padding-top: 8px;
+--
+.sidebar-header {
+  margin-bottom: 32px;
+}
+
+.sidebar-logo {
+=== sidebar-heading ===
+.sidebar-heading {
+=== sidebar-list ===
+.sidebar-list {
+.sidebar-list li {
+.sidebar-list a {
+=== sidebar-tag ===
+.sidebar-tags {
+.sidebar-tag {
+.sidebar-tag:hover {
+=== width 220 ===
+  width: 220px;
