@@ -1,0 +1,3 @@
+=== legacy file deleted ===
+=== migration file exists ===
+_posts/2026-03-11-gemini-embedding-2-release.md

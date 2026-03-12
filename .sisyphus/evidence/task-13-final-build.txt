@@ -1,0 +1,24 @@
+=== Build Output ===
+ruby 3.1.1p18 (2022-02-18 revision 53f5fc4236) [x86_64-linux-musl]
+Configuration file: /srv/jekyll/_config.yml
+            Source: /srv/jekyll
+       Destination: /srv/jekyll/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... 
+                    done in 0.051 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.
+
+=== Output Files ===
+index.html: _site/index.html
+article: _site/tech/gemini-embedding-2-release/index.html
+categories: _site/categories/index.html
+tags: _site/tags/index.html
+CNAME: blog.noelkim12.dev
+main.css: _site/assets/css/main.css
+components.css: _site/assets/css/components.css
+sidebar.js: _site/assets/js/sidebar.js
+
+=== Exclusions ===
+.sisyphus: ls: cannot access '_site/.sisyphus/': No such file or directory
+Gemfile: ls: cannot access '_site/Gemfile': No such file or directory
+Legacy HTML: ls: cannot access '_site/tech/gemini-embedding-2-release.html': No such file or directory
