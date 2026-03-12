@@ -1,0 +1,34 @@
+=== callout.html content ===
+<div class="callout">
+  <p>{{ include.content }}</p>
+</div>
+
+=== tag-badge.html content ===
+<span class="tag {% if include.type %}{{ include.type }}{% endif %}">{{ include.text }}</span>
+
+=== benchmark-figure.html content ===
+<figure class="benchmark-figure">
+  <img src="{{ include.src }}" alt="{{ include.alt }}">
+  <figcaption class="benchmark-caption">{{ include.caption }}</figcaption>
+</figure>
+
+=== spec-grid.html content ===
+<div class="spec-grid">
+  {{ include.content }}
+</div>
+
+=== pipeline-compare.html content ===
+<div class="pipeline-compare">
+  {{ include.content }}
+</div>
+
+=== callout uses include.content ===
+  <p>{{ include.content }}</p>
+=== tag-badge uses include.type ===
+<span class="tag {% if include.type %}{{ include.type }}{% endif %}">{{ include.text }}</span>
+=== benchmark uses include.src ===
+  <img src="{{ include.src }}" alt="{{ include.alt }}">
+=== callout has class=callout ===
+<div class="callout">
+=== spec-grid has class=spec-grid ===
+<div class="spec-grid">

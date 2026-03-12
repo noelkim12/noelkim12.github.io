@@ -1,0 +1,6 @@
+=== 5 includes exist ===
+_includes/benchmark-figure.html
+_includes/callout.html
+_includes/pipeline-compare.html
+_includes/spec-grid.html
+_includes/tag-badge.html
