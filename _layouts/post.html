@@ -1,0 +1,25 @@
+---
+layout: default
+---
+
+<article class="post">
+  <header class="report-header">
+    <div class="report-meta">
+      <span>{{ page.categories | first | default: 'Tech Brief' | capitalize }} — {{ page.date | date: "%Y.%m.%d" }}</span>
+      {% if page.badge %}
+      <span class="report-badge">{{ page.badge }}</span>
+      {% endif %}
+    </div>
+    <h1 class="report-title">{{ page.title }}</h1>
+    {% if page.subtitle %}
+    <p class="report-subtitle">{{ page.subtitle }}</p>
+    {% endif %}
+  </header>
+
+  {{ content }}
+
+  <footer class="report-footer">
+    <span>{{ page.title }}</span>
+    <span>{{ page.date | date: "%Y.%m.%d" }}</span>
+  </footer>
+</article>

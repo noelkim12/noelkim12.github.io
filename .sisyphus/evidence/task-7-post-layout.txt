@@ -1,0 +1,26 @@
+=== file exists ===
+_layouts/post.html
+=== layout: default ===
+layout: default
+=== report-header ===
+  <header class="report-header">
+=== page.title ===
+    <h1 class="report-title">{{ page.title }}</h1>
+    <span>{{ page.title }}</span>
+=== page.date ===
+      <span>{{ page.categories | first | default: 'Tech Brief' | capitalize }} — {{ page.date | date: "%Y.%m.%d" }}</span>
+    <span>{{ page.date | date: "%Y.%m.%d" }}</span>
+=== report-badge ===
+      <span class="report-badge">{{ page.badge }}</span>
+=== content block ===
+  {{ content }}
+=== report-footer ===
+  <footer class="report-footer">
+ruby 3.1.1p18 (2022-02-18 revision 53f5fc4236) [x86_64-linux-musl]
+Configuration file: /srv/jekyll/_config.yml
+            Source: /srv/jekyll
+       Destination: /srv/jekyll/_site
+ Incremental build: disabled. Enable with --incremental
+      Generating... 
+                    done in 0.019 seconds.
+ Auto-regeneration: disabled. Use --watch to enable.
