@@ -398,3 +398,24 @@ body {
     display: none !important;
   }
 }
+
+/* ── Category & Tag Pages ── */
+.page-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 900;
+  margin-bottom: 40px;
+  color: var(--ink);
+}
+
+.category-section,
+.tag-section {
+  margin-bottom: 48px;
+}
+
+.tag-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 48px;
+}

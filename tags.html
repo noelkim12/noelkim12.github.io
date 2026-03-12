@@ -1,0 +1,31 @@
+---
+layout: default
+title: "Tags"
+permalink: /tags/
+---
+
+<h1 class="page-title">Tags</h1>
+
+<div class="tag-cloud">
+  {% for tag in site.tags %}
+  <a href="#{{ tag[0] | slugify }}" class="sidebar-tag">{{ tag[0] }} ({{ tag[1].size }})</a>
+  {% endfor %}
+</div>
+
+{% for tag in site.tags %}
+<section id="{{ tag[0] | slugify }}" class="tag-section">
+  <h2 class="section-label">{{ tag[0] }}</h2>
+  <ul class="article-list">
+    {% for post in tag[1] %}
+    <li class="article-item">
+      <a href="{{ post.url | relative_url }}" class="article-link">
+        <div class="article-meta">
+          <span class="article-date">{{ post.date | date: "%Y.%m.%d" }}</span>
+        </div>
+        <h3 class="article-title">{{ post.title }}</h3>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

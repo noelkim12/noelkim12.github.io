@@ -1,0 +1,24 @@
+---
+layout: default
+title: "Categories"
+permalink: /categories/
+---
+
+<h1 class="page-title">Categories</h1>
+{% for category in site.categories %}
+<section id="{{ category[0] | slugify }}" class="category-section">
+  <h2 class="section-label">{{ category[0] }}</h2>
+  <ul class="article-list">
+    {% for post in category[1] %}
+    <li class="article-item">
+      <a href="{{ post.url | relative_url }}" class="article-link">
+        <div class="article-meta">
+          <span class="article-date">{{ post.date | date: "%Y.%m.%d" }}</span>
+        </div>
+        <h3 class="article-title">{{ post.title }}</h3>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
