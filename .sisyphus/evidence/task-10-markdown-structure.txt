@@ -1,0 +1,27 @@
+=== file exists ===
+_posts/2026-03-11-gemini-embedding-2-release.md
+=== front matter ===
+---
+layout: post
+title: "Gemini Embedding 2와 음성 검색 파이프라인의 변화 가능성"
+subtitle: "Google 최초의 네이티브 멀티모달 임베딩 모델이 음성 RAG 파이프라인의 STT 의존도를 낮출 수 있을지 분석합니다."
+date: 2026-03-11
+categories: [tech]
+tags: [Speech-RAG, Embedding, Google, Voice-Agent]
+badge: "Speech RAG"
+---
+
+=== callout include ===
+{% include callout.html content="기존 검색 파이프라인: 음성 → <strong>STT(Whisper 등)</strong> → 텍스트 청킹 → 텍스트 임베딩 → 벡터DB<br>새 검색 파이프라인: 음성 → <strong>오디오 청킹</strong> → 바로 임베딩 → 벡터DB<br><small style='color:var(--muted);'>※ 감사·자막·요약·규정 준수 등 다른 목적의 STT는 여전히 필요할 수 있습니다.</small>" %}
+=== spec-grid include ===
+{% include spec-grid.html content=spec_content %}
+=== pipeline include ===
+{% include pipeline-compare.html content=pipeline_content %}
+=== benchmark include ===
+{% include benchmark-figure.html src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-embedding-2-benchmarks.width-1000.format-webp.webp" alt="Gemini Embedding 2 Benchmark Comparison Table" caption="<strong>Figure 1.</strong> Gemini Embedding 2 멀티모달 벤치마크 비교. 특히 Speech-Text 카테고리(MSEB 73.9, MSEB ASR 70.4)는 경쟁 모델이 미지원하거나 점수를 공개하지 않은 영역입니다. <em>출처: Google Blog (2026.03.10)</em>" %}
+=== tag-badge include ===
+  <div class="consideration-title">{% include tag-badge.html type="warn" text="주의" %} 오디오 80초 제한</div>
+  <div class="consideration-title">{% include tag-badge.html type="warn" text="주의" %} 폐쇄망 환경 제약</div>
+  <div class="consideration-title">{% include tag-badge.html type="info" text="참고" %} 임베딩 공간 비호환</div>
+  <div class="consideration-title">{% include tag-badge.html type="good" text="강점" %} 검색 단계의 STT 의존도 감소</div>
+  <div class="consideration-title">{% include tag-badge.html type="good" text="가능성" %} 음성 신호 활용 가능성</div>
