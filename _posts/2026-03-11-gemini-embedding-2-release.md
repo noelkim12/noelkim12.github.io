@@ -3,7 +3,7 @@ layout: post
 title: "Gemini Embedding 2와 음성 검색 파이프라인의 변화 가능성"
 subtitle: "Google 최초의 네이티브 멀티모달 임베딩 모델이 음성 RAG 파이프라인의 STT 의존도를 낮출 수 있을지 분석합니다."
 date: 2026-03-11
-categories: [tech]
+categories: [embedding]
 tags: [Speech-RAG, Embedding, Google, Voice-Agent]
 badge: "Speech RAG"
 ---

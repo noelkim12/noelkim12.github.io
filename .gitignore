@@ -3,3 +3,7 @@ _site/
 .jekyll-cache/
 .sass-cache/
 Gemfile.lock
+.history/
+.sisyphus/
+.vscode/
+vendor/bundle/
